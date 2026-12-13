@@ -78,7 +78,7 @@ export function TechnologiesSection() {
                 <figure className="flex flex-col gap-2">
                   <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-accent">
                     <Image
-                      src={photo.src || "/placeholder.svg"}
+                      src={photo.src}
                       alt={item.photoCaption ?? item.name}
                       fill
                       sizes="(min-width: 768px) 360px, 100vw"

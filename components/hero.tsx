@@ -60,7 +60,7 @@ export function Hero() {
           <div className="glass relative overflow-hidden rounded-[2rem] p-2">
             <div className="relative aspect-[4/3] overflow-hidden rounded-[1.6rem]">
               <Image
-                src={photos.mobile.src || "/placeholder.svg"}
+                src={photos.mobile.src}
                 alt={t.hero.photoCaption}
                 fill
                 priority

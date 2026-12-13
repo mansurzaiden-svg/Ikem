@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="IKEM Technologies">
+  <rect width="180" height="180" rx="40" fill="#145b50"/>
+  <path d="M28 34h124v112H28z" fill="#16865d" opacity=".45"/>
+  <text x="90" y="106" fill="#f8fcf9" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="-5" text-anchor="middle">IK</text>
+  <circle cx="142" cy="48" r="10" fill="#72c99a"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "IKEM Technologies",
+  "short_name": "IKEM",
+  "description": "Thermocatalytic processing of hydrocarbon feedstock and waste into commercial products.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FCF9",
+  "theme_color": "#BDEDF0",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,3 +1,5 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/onest';
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
@@ -5,8 +7,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-onest), 'Onest Fallback', system-ui, sans-serif;
-  --font-display: var(--font-manrope), 'Manrope Fallback', system-ui, sans-serif;
+  --font-sans: 'Onest Variable', system-ui, sans-serif;
+  --font-display: 'Manrope Variable', system-ui, sans-serif;
 
   --color-leaf: var(--leaf);
   --color-aqua: var(--aqua);

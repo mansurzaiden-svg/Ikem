@@ -129,7 +129,7 @@ export function HowItWorks() {
               <figure className="flex flex-col gap-2">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-accent">
                   <Image
-                    src={photos[stage.photo].src || "/placeholder.svg"}
+                    src={photos[stage.photo].src}
                     alt={stage.photoCaption ?? stage.name}
                     fill
                     sizes="(min-width: 1024px) 380px, 100vw"

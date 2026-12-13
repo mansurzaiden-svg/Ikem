@@ -23,7 +23,7 @@ export function TeamSection() {
                 <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.6rem] bg-accent sm:w-56 sm:shrink-0">
                   {portrait ? (
                     <Image
-                      src={portrait.src || "/placeholder.svg"}
+                      src={portrait.src}
                       alt={m.name}
                       fill
                       sizes="(min-width: 640px) 224px, 100vw"

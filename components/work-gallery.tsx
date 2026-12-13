@@ -75,7 +75,7 @@ export function WorkGallery() {
                   className="group relative block size-full overflow-hidden rounded-[1.6rem] bg-accent text-left"
                 >
                   <Image
-                    src={photos[item.photo].src || "/placeholder.svg"}
+                    src={photos[item.photo].src}
                     alt={item.caption}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
@@ -103,7 +103,7 @@ export function WorkGallery() {
         {current && (
           <figure className="flex flex-col">
             <div className="relative h-[70vh] w-full">
-              <Image src={photos[current.photo].src || "/placeholder.svg"} alt={current.caption} fill sizes="94vw" className="object-contain" />
+              <Image src={photos[current.photo].src} alt={current.caption} fill sizes="94vw" className="object-contain" />
             </div>
             <figcaption className="flex items-center justify-between gap-3 p-3 pl-5">
               <span className="text-sm font-medium">{current.caption}</span>

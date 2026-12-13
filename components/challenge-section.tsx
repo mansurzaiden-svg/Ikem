@@ -21,7 +21,7 @@ export function ChallengeSection() {
         <figure className="flex flex-col gap-3">
           <div className="relative overflow-hidden rounded-[1.6rem] bg-accent">
             <Image
-              src={photo.src || "/placeholder.svg"}
+              src={photo.src}
               alt={c.photoAlt}
               width={photo.width}
               height={photo.height}
